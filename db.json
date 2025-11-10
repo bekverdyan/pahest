@@ -8,7 +8,7 @@
       "genre": "Drama",
       "rating": 9.3,
       "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
-      "poster": "https://via.placeholder.com/300x450/4A5568/FFFFFF?text=Shawshank"
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
     },
     {
       "id": 2,
@@ -18,7 +18,7 @@
       "genre": "Crime",
       "rating": 9.2,
       "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
-      "poster": "https://via.placeholder.com/300x450/4A5568/FFFFFF?text=Godfather"
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
     },
     {
       "id": 3,
@@ -28,7 +28,7 @@
       "genre": "Action",
       "rating": 9.0,
       "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests.",
-      "poster": "https://via.placeholder.com/300x450/4A5568/FFFFFF?text=Dark+Knight"
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
     },
     {
       "id": 4,
@@ -38,7 +38,7 @@
       "genre": "Crime",
       "rating": 8.9,
       "description": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
-      "poster": "https://via.placeholder.com/300x450/4A5568/FFFFFF?text=Pulp+Fiction"
+      "poster": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
     },
     {
       "id": 5,
@@ -48,7 +48,7 @@
       "genre": "Drama",
       "rating": 8.8,
       "description": "The presidencies of Kennedy and Johnson, the Vietnam War, and other historical events unfold from the perspective of an Alabama man.",
-      "poster": "https://via.placeholder.com/300x450/4A5568/FFFFFF?text=Forrest+Gump"
+      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
     }
   ]
 }
