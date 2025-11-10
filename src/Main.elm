@@ -1,8 +1,10 @@
 module Main exposing (..)
 
 import Browser
-import Html exposing (Html, div, h1, text)
-import Html.Attributes exposing (style)
+import Html exposing (Html, div, h1, h2, h3, p, img, text)
+import Html.Attributes exposing (style, src, alt)
+import Http
+import Json.Decode as Decode exposing (Decoder, field, string, int, float)
 
 
 -- MAIN
@@ -21,27 +23,54 @@ main =
 -- MODEL
 
 
+type alias Film =
+    { id : String
+    , title : String
+    , year : Int
+    , director : String
+    , genre : String
+    , rating : Float
+    , description : String
+    , poster : String
+    }
+
+
 type alias Model =
-    {}
+    { films : List Film
+    , status : Status
+    }
+
+
+type Status
+    = Loading
+    | Success
+    | Failure Http.Error
 
 
 init : () -> ( Model, Cmd Msg )
 init _ =
-    ( {}, Cmd.none )
+    ( { films = [], status = Loading }
+    , fetchFilms
+    )
 
 
 -- UPDATE
 
 
 type Msg
-    = NoOp
+    = GotFilms (Result Http.Error (List Film))
 
 
 update : Msg -> Model -> ( Model, Cmd Msg )
 update msg model =
     case msg of
-        NoOp ->
-            ( model, Cmd.none )
+        GotFilms result ->
+            case result of
+                Ok films ->
+                    ( { model | films = films, status = Success }, Cmd.none )
+
+                Err error ->
+                    ( { model | status = Failure error }, Cmd.none )
 
 
 -- SUBSCRIPTIONS
@@ -52,17 +81,180 @@ subscriptions model =
     Sub.none
 
 
+-- HTTP
+
+
+fetchFilms : Cmd Msg
+fetchFilms =
+    Http.get
+        { url = "http://localhost:3000/films"
+        , expect = Http.expectJson GotFilms filmsDecoder
+        }
+
+
+filmsDecoder : Decoder (List Film)
+filmsDecoder =
+    Decode.list filmDecoder
+
+
+filmDecoder : Decoder Film
+filmDecoder =
+    Decode.map8 Film
+        (field "id" string)
+        (field "title" string)
+        (field "year" int)
+        (field "director" string)
+        (field "genre" string)
+        (field "rating" float)
+        (field "description" string)
+        (field "poster" string)
+
+
+-- HELPERS
+
+
+errorToString : Http.Error -> String
+errorToString error =
+    case error of
+        Http.BadUrl url ->
+            "Bad URL: " ++ url
+
+        Http.Timeout ->
+            "Request timed out"
+
+        Http.NetworkError ->
+            "Network error - check if json-server is running on port 3000"
+
+        Http.BadStatus status ->
+            "Bad status: " ++ String.fromInt status
+
+        Http.BadBody body ->
+            "Bad body: " ++ body
+
+
 -- VIEW
 
 
 view : Model -> Html Msg
 view model =
     div
-        [ style "display" "flex"
-        , style "justify-content" "center"
-        , style "align-items" "center"
-        , style "height" "100vh"
-        , style "font-family" "Arial, sans-serif"
+        [ style "font-family" "Arial, sans-serif"
+        , style "padding" "20px"
+        , style "background-color" "#f5f5f5"
+        , style "min-height" "100vh"
         ]
-        [ h1 [] [ text "Hello!" ]
+        [ h1
+            [ style "text-align" "center"
+            , style "color" "#333"
+            , style "margin-bottom" "40px"
+            ]
+            [ text "Film Store" ]
+        , viewContent model
+        ]
+
+
+viewContent : Model -> Html Msg
+viewContent model =
+    case model.status of
+        Loading ->
+            div
+                [ style "text-align" "center"
+                , style "padding" "40px"
+                , style "font-size" "18px"
+                , style "color" "#666"
+                ]
+                [ text "Loading films..." ]
+
+        Failure error ->
+            div
+                [ style "text-align" "center"
+                , style "padding" "40px"
+                ]
+                [ div
+                    [ style "font-size" "20px"
+                    , style "color" "#d32f2f"
+                    , style "margin-bottom" "16px"
+                    ]
+                    [ text "Failed to load films" ]
+                , div
+                    [ style "font-size" "16px"
+                    , style "color" "#666"
+                    , style "background-color" "#ffebee"
+                    , style "padding" "16px"
+                    , style "border-radius" "8px"
+                    , style "max-width" "600px"
+                    , style "margin" "0 auto"
+                    , style "border-left" "4px solid #d32f2f"
+                    ]
+                    [ text (errorToString error) ]
+                ]
+
+        Success ->
+            div
+                [ style "display" "grid"
+                , style "grid-template-columns" "repeat(auto-fill, minmax(300px, 1fr))"
+                , style "gap" "20px"
+                , style "max-width" "1200px"
+                , style "margin" "0 auto"
+                ]
+                (List.map viewFilmCard model.films)
+
+
+viewFilmCard : Film -> Html Msg
+viewFilmCard film =
+    div
+        [ style "background-color" "white"
+        , style "border-radius" "8px"
+        , style "box-shadow" "0 2px 8px rgba(0,0,0,0.1)"
+        , style "overflow" "hidden"
+        , style "transition" "transform 0.2s"
+        , style "cursor" "pointer"
+        ]
+        [ img
+            [ src film.poster
+            , alt film.title
+            , style "width" "100%"
+            , style "height" "450px"
+            , style "object-fit" "cover"
+            ]
+            []
+        , div
+            [ style "padding" "16px" ]
+            [ h2
+                [ style "margin" "0 0 8px 0"
+                , style "color" "#333"
+                , style "font-size" "20px"
+                ]
+                [ text film.title ]
+            , div
+                [ style "display" "flex"
+                , style "justify-content" "space-between"
+                , style "margin-bottom" "8px"
+                , style "color" "#666"
+                , style "font-size" "14px"
+                ]
+                [ text (String.fromInt film.year)
+                , text ("★ " ++ String.fromFloat film.rating)
+                ]
+            , p
+                [ style "margin" "0 0 8px 0"
+                , style "color" "#666"
+                , style "font-size" "14px"
+                ]
+                [ text ("Director: " ++ film.director) ]
+            , p
+                [ style "margin" "0 0 12px 0"
+                , style "color" "#666"
+                , style "font-size" "14px"
+                , style "font-weight" "bold"
+                ]
+                [ text film.genre ]
+            , p
+                [ style "margin" "0"
+                , style "color" "#555"
+                , style "font-size" "14px"
+                , style "line-height" "1.4"
+                ]
+                [ text film.description ]
+            ]
         ]

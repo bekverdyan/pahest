@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Film Store Elm SPA with JSON Server",
   "scripts": {
-    "server": "json-server --watch db.json --port 3000",
-    "dev": "json-server --watch db.json --port 3000"
+    "server": "json-server --watch db.json --port 3000 --static .",
+    "dev": "json-server --watch db.json --port 3000 --static ."
   },
   "devDependencies": {
     "json-server": "^0.17.4"
