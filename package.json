@@ -4,9 +4,12 @@
   "description": "Film Store Elm SPA with JSON Server",
   "scripts": {
     "server": "json-server --watch db.json --port 3000 --static .",
-    "dev": "json-server --watch db.json --port 3000 --static ."
+    "dev": "json-server --watch db.json --port 3000 --static .",
+    "test": "elm-test",
+    "test:watch": "elm-test --watch"
   },
   "devDependencies": {
-    "json-server": "^0.17.4"
+    "json-server": "^0.17.4",
+    "elm-test": "^0.19.1-revision12"
   }
 }
