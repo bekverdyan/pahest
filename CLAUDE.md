@@ -55,6 +55,24 @@ pahest/
 
 ## Development
 
+### Development Practice: Test-Driven Development
+
+**IMPORTANT**: For each change in the Elm project, write tests first, then write the code.
+
+This Test-Driven Development (TDD) approach ensures:
+- Code is testable by design
+- Better code quality and fewer bugs
+- Clear requirements before implementation
+- Confidence when refactoring
+
+**Workflow**:
+1. Write a failing test for the new feature/change
+2. Run tests to confirm it fails: `npm test`
+3. Write the minimal code to make the test pass
+4. Run tests to confirm it passes: `npm test`
+5. Refactor if needed while keeping tests green
+6. Repeat for the next feature
+
 ### Start the Development Server
 
 Start json-server with static file serving:
@@ -212,7 +230,10 @@ This project is for educational purposes.
 ## Contributing
 
 To contribute:
-1. Make your changes
-2. Ensure tests pass: `npm test`
-3. Compile without errors: `elm make src/Main.elm --output=elm.js`
-4. Test in browser at `http://localhost:3000/`
+1. **Write tests first** for your new feature or change (see TDD workflow above)
+2. Implement the code to make tests pass
+3. Ensure all tests pass: `npm test`
+4. Compile without errors: `elm make src/Main.elm --output=elm.js`
+5. Test in browser at `http://localhost:3000/`
+
+Remember: Always follow the Test-Driven Development approach - write tests before code!
