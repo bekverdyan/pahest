@@ -14,6 +14,7 @@ suite =
         , updateTests
         , errorToStringTests
         , searchTests
+        , popupTests
         ]
 
 
@@ -150,7 +151,7 @@ updateTests =
             \_ ->
                 let
                     initialModel =
-                        { films = [], status = Loading, searchQuery = "" }
+                        { films = [], status = Loading, searchQuery = "", selectedFilm = Nothing }
 
                     films =
                         [ { id = "1"
@@ -194,7 +195,7 @@ updateTests =
             \_ ->
                 let
                     initialModel =
-                        { films = [], status = Loading, searchQuery = "" }
+                        { films = [], status = Loading, searchQuery = "", selectedFilm = Nothing }
 
                     msg =
                         GotFilms (Err Http.NetworkError)
@@ -279,7 +280,7 @@ searchTests =
             \_ ->
                 let
                     initialModel =
-                        { films = [], status = Loading, searchQuery = "" }
+                        { films = [], status = Loading, searchQuery = "", selectedFilm = Nothing }
 
                     msg =
                         SearchInput "inception"
@@ -419,4 +420,69 @@ searchTests =
                         Main.filterFilms "nonexistent" films
                 in
                 Expect.equal (List.length filtered) 0
+        ]
+
+
+popupTests : Test
+popupTests =
+    describe "Popup Functionality Tests"
+        [ test "initially no film is selected" <|
+            \_ ->
+                let
+                    initialModel =
+                        { films = [], status = Loading, searchQuery = "", selectedFilm = Nothing }
+                in
+                Expect.equal initialModel.selectedFilm Nothing
+        , test "SelectFilm message updates selectedFilm" <|
+            \_ ->
+                let
+                    film =
+                        { id = "1"
+                        , title = "Test Movie"
+                        , year = 2023
+                        , director = "Test Director"
+                        , genre = "Drama"
+                        , rating = 8.5
+                        , description = "Test description"
+                        , poster = "https://example.com/poster.jpg"
+                        }
+
+                    initialModel =
+                        { films = [], status = Loading, searchQuery = "", selectedFilm = Nothing }
+
+                    msg =
+                        SelectFilm film
+
+                    ( newModel, _ ) =
+                        Main.update msg initialModel
+                in
+                Expect.equal newModel.selectedFilm (Just film)
+        , test "ClosePopup message clears selectedFilm" <|
+            \_ ->
+                let
+                    film =
+                        { id = "1"
+                        , title = "Test Movie"
+                        , year = 2023
+                        , director = "Test Director"
+                        , genre = "Drama"
+                        , rating = 8.5
+                        , description = "Test description"
+                        , poster = "https://example.com/poster.jpg"
+                        }
+
+                    initialModel =
+                        { films = []
+                        , status = Loading
+                        , searchQuery = ""
+                        , selectedFilm = Just film
+                        }
+
+                    msg =
+                        ClosePopup
+
+                    ( newModel, _ ) =
+                        Main.update msg initialModel
+                in
+                Expect.equal newModel.selectedFilm Nothing
         ]

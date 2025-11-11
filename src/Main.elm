@@ -1,9 +1,9 @@
 module Main exposing (..)
 
 import Browser
-import Html exposing (Html, div, h1, h2, h3, p, img, input, text)
+import Html exposing (Html, div, h1, h2, h3, p, img, input, button, text, span)
 import Html.Attributes exposing (style, src, alt, placeholder, value)
-import Html.Events exposing (onInput)
+import Html.Events exposing (onInput, onClick)
 import Http
 import Json.Decode as Decode exposing (Decoder, field, string, int, float)
 
@@ -40,6 +40,7 @@ type alias Model =
     { films : List Film
     , status : Status
     , searchQuery : String
+    , selectedFilm : Maybe Film
     }
 
 
@@ -51,7 +52,7 @@ type Status
 
 init : () -> ( Model, Cmd Msg )
 init _ =
-    ( { films = [], status = Loading, searchQuery = "" }
+    ( { films = [], status = Loading, searchQuery = "", selectedFilm = Nothing }
     , fetchFilms
     )
 
@@ -62,6 +63,8 @@ init _ =
 type Msg
     = GotFilms (Result Http.Error (List Film))
     | SearchInput String
+    | SelectFilm Film
+    | ClosePopup
 
 
 update : Msg -> Model -> ( Model, Cmd Msg )
@@ -77,6 +80,12 @@ update msg model =
 
         SearchInput query ->
             ( { model | searchQuery = query }, Cmd.none )
+
+        SelectFilm film ->
+            ( { model | selectedFilm = Just film }, Cmd.none )
+
+        ClosePopup ->
+            ( { model | selectedFilm = Nothing }, Cmd.none )
 
 
 -- SUBSCRIPTIONS
@@ -176,6 +185,7 @@ view model =
             [ text "Film Store" ]
         , viewSearchBar model
         , viewContent model
+        , viewPopup model
         ]
 
 
@@ -266,7 +276,8 @@ viewContent model =
 viewFilmCard : Film -> Html Msg
 viewFilmCard film =
     div
-        [ style "background-color" "white"
+        [ onClick (SelectFilm film)
+        , style "background-color" "white"
         , style "border-radius" "8px"
         , style "box-shadow" "0 2px 8px rgba(0,0,0,0.1)"
         , style "overflow" "hidden"
@@ -321,3 +332,136 @@ viewFilmCard film =
                 [ text film.description ]
             ]
         ]
+
+
+viewPopup : Model -> Html Msg
+viewPopup model =
+    case model.selectedFilm of
+        Nothing ->
+            text ""
+
+        Just film ->
+            div
+                [ onClick ClosePopup
+                , style "position" "fixed"
+                , style "top" "0"
+                , style "left" "0"
+                , style "width" "100%"
+                , style "height" "100%"
+                , style "background-color" "rgba(0, 0, 0, 0.8)"
+                , style "display" "flex"
+                , style "justify-content" "center"
+                , style "align-items" "center"
+                , style "z-index" "1000"
+                , style "padding" "20px"
+                , style "box-sizing" "border-box"
+                ]
+                [ div
+                    [ style "background-color" "white"
+                    , style "border-radius" "12px"
+                    , style "max-width" "800px"
+                    , style "width" "100%"
+                    , style "max-height" "90vh"
+                    , style "overflow-y" "auto"
+                    , style "position" "relative"
+                    ]
+                    [ button
+                        [ onClick ClosePopup
+                        , style "position" "absolute"
+                        , style "top" "16px"
+                        , style "right" "16px"
+                        , style "background-color" "transparent"
+                        , style "border" "none"
+                        , style "font-size" "32px"
+                        , style "cursor" "pointer"
+                        , style "color" "#666"
+                        , style "width" "40px"
+                        , style "height" "40px"
+                        , style "display" "flex"
+                        , style "align-items" "center"
+                        , style "justify-content" "center"
+                        , style "border-radius" "50%"
+                        , style "transition" "background-color 0.2s"
+                        ]
+                        [ text "×" ]
+                    , div
+                        [ style "display" "flex"
+                        , style "flex-direction" "column"
+                        , style "gap" "20px"
+                        ]
+                        [ img
+                            [ src film.poster
+                            , alt film.title
+                            , style "width" "100%"
+                            , style "max-height" "400px"
+                            , style "object-fit" "cover"
+                            , style "border-radius" "12px 12px 0 0"
+                            ]
+                            []
+                        , div
+                            [ style "padding" "0 24px 24px 24px" ]
+                            [ h2
+                                [ style "margin" "0 0 16px 0"
+                                , style "color" "#333"
+                                , style "font-size" "28px"
+                                ]
+                                [ text film.title ]
+                            , div
+                                [ style "display" "flex"
+                                , style "gap" "20px"
+                                , style "margin-bottom" "16px"
+                                , style "flex-wrap" "wrap"
+                                ]
+                                [ div []
+                                    [ span
+                                        [ style "color" "#666"
+                                        , style "font-weight" "bold"
+                                        ]
+                                        [ text "Year: " ]
+                                    , text (String.fromInt film.year)
+                                    ]
+                                , div []
+                                    [ span
+                                        [ style "color" "#666"
+                                        , style "font-weight" "bold"
+                                        ]
+                                        [ text "Rating: " ]
+                                    , text ("★ " ++ String.fromFloat film.rating)
+                                    ]
+                                , div []
+                                    [ span
+                                        [ style "color" "#666"
+                                        , style "font-weight" "bold"
+                                        ]
+                                        [ text "Genre: " ]
+                                    , text film.genre
+                                    ]
+                                ]
+                            , div
+                                [ style "margin-bottom" "16px" ]
+                                [ span
+                                    [ style "color" "#666"
+                                    , style "font-weight" "bold"
+                                    ]
+                                    [ text "Director: " ]
+                                , text film.director
+                                ]
+                            , div []
+                                [ h3
+                                    [ style "margin" "0 0 8px 0"
+                                    , style "color" "#333"
+                                    , style "font-size" "20px"
+                                    ]
+                                    [ text "Description" ]
+                                , p
+                                    [ style "margin" "0"
+                                    , style "color" "#555"
+                                    , style "line-height" "1.6"
+                                    , style "font-size" "16px"
+                                    ]
+                                    [ text film.description ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ]
