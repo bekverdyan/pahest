@@ -1,8 +1,8 @@
 module Main exposing (..)
 
 import Browser
-import Html exposing (Html, div, h1, h2, h3, p, img, input, button, text, span)
-import Html.Attributes exposing (class, src, alt, placeholder, value)
+import Html exposing (Html, div, h1, h2, h3, p, img, input, button, text, span, main_, header, section, article, footer)
+import Html.Attributes exposing (class, src, alt, placeholder, value, style)
 import Html.Events exposing (onInput, onClick)
 import Http
 import Json.Decode as Decode exposing (Decoder, field, string, int, float)
@@ -171,11 +171,14 @@ errorToString error =
 
 view : Model -> Html Msg
 view model =
-    div
-        [ class "app-container" ]
-        [ h1
-            [ class "app-title" ]
-            [ text "Film Store" ]
+    main_
+        [ class "container" ]
+        [ header
+            []
+            [ h1
+                []
+                [ text "Film Store" ]
+            ]
         , viewSearchBar model
         , viewContent model
         , viewPopup model
@@ -184,34 +187,30 @@ view model =
 
 viewSearchBar : Model -> Html Msg
 viewSearchBar model =
-    div
-        [ class "search-container" ]
-        [ input
-            [ placeholder "Search films by title, director, or genre..."
-            , value model.searchQuery
-            , onInput SearchInput
-            , class "search-input"
-            ]
-            []
+    input
+        [ placeholder "Search films by title, director, or genre..."
+        , value model.searchQuery
+        , onInput SearchInput
         ]
+        []
 
 
 viewContent : Model -> Html Msg
 viewContent model =
     case model.status of
         Loading ->
-            div
-                [ class "status-message status-loading" ]
+            p
+                []
                 [ text "Loading films..." ]
 
         Failure error ->
-            div
-                [ class "status-message" ]
-                [ div
-                    [ class "status-error" ]
+            article
+                []
+                [ h2
+                    []
                     [ text "Failed to load films" ]
-                , div
-                    [ class "error-details" ]
+                , p
+                    []
                     [ text (errorToString error) ]
                 ]
 
@@ -221,47 +220,41 @@ viewContent model =
                     filterFilms model.searchQuery model.films
             in
             if List.isEmpty filteredFilms then
-                div
-                    [ class "no-results" ]
+                p
+                    []
                     [ text ("No films found matching \"" ++ model.searchQuery ++ "\"") ]
 
             else
-                div
-                    [ class "films-grid" ]
+                section
+                    [ class "grid" ]
                     (List.map viewFilmCard filteredFilms)
 
 
 viewFilmCard : Film -> Html Msg
 viewFilmCard film =
-    div
+    article
         [ onClick (SelectFilm film)
-        , class "film-card"
+        , style "cursor" "pointer"
         ]
         [ img
             [ src film.poster
             , alt film.title
-            , class "film-poster"
             ]
             []
         , div
-            [ class "film-card-content" ]
-            [ h2
-                [ class "film-title" ]
+            []
+            [ h3
+                []
                 [ text film.title ]
-            , div
-                [ class "film-meta" ]
-                [ text (String.fromInt film.year)
-                , text ("★ " ++ String.fromFloat film.rating)
-                ]
             , p
-                [ class "film-director" ]
+                []
+                [ text (String.fromInt film.year ++ " • ★ " ++ String.fromFloat film.rating) ]
+            , p
+                []
                 [ text ("Director: " ++ film.director) ]
             , p
-                [ class "film-genre" ]
+                [ style "font-weight" "bold" ]
                 [ text film.genre ]
-            , p
-                [ class "film-description" ]
-                [ text film.description ]
             ]
         ]
 
@@ -275,74 +268,42 @@ viewPopup model =
         Just film ->
             div
                 [ onClick ClosePopup
-                , class "popup-overlay"
+                , class "modal-backdrop"
                 ]
-                [ div
-                    [ class "popup-content"
+                [ article
+                    [ class "modal-dialog"
                     ]
-                    [ button
-                        [ onClick ClosePopup
-                        , class "popup-close-button"
-                        ]
-                        [ text "×" ]
-                    , div
-                        [ class "popup-inner"
-                        ]
-                        [ img
-                            [ src film.poster
-                            , alt film.title
-                            , class "popup-poster"
+                    [ header
+                        []
+                        [ button
+                            [ onClick ClosePopup
+                            , style "float" "right"
+                            , style "margin" "0"
                             ]
+                            [ text "✕" ]
+                        , h2
                             []
-                        , div
-                            [ class "popup-details" ]
-                            [ h2
-                                [ class "popup-title"
-                                ]
-                                [ text film.title ]
-                            , div
-                                [ class "popup-info-row"
-                                ]
-                                [ div [ class "popup-info-item" ]
-                                    [ span
-                                        [ class "popup-label"
-                                        ]
-                                        [ text "Year: " ]
-                                    , text (String.fromInt film.year)
-                                    ]
-                                , div [ class "popup-info-item" ]
-                                    [ span
-                                        [ class "popup-label"
-                                        ]
-                                        [ text "Rating: " ]
-                                    , text ("★ " ++ String.fromFloat film.rating)
-                                    ]
-                                , div [ class "popup-info-item" ]
-                                    [ span
-                                        [ class "popup-label"
-                                        ]
-                                        [ text "Genre: " ]
-                                    , text film.genre
-                                    ]
-                                ]
-                            , div
-                                [ class "popup-director" ]
-                                [ span
-                                    [ class "popup-label"
-                                    ]
-                                    [ text "Director: " ]
-                                , text film.director
-                                ]
-                            , div [ class "popup-description-section" ]
-                                [ h3
-                                    []
-                                    [ text "Description" ]
-                                , p
-                                    [ class "popup-description-text"
-                                    ]
-                                    [ text film.description ]
-                                ]
-                            ]
+                            [ text film.title ]
                         ]
+                    , img
+                        [ src film.poster
+                        , alt film.title
+                        , style "width" "100%"
+                        , style "max-height" "400px"
+                        , style "object-fit" "cover"
+                        ]
+                        []
+                    , p
+                        []
+                        [ text ("Year: " ++ String.fromInt film.year ++ " • Rating: ★ " ++ String.fromFloat film.rating ++ " • Genre: " ++ film.genre) ]
+                    , p
+                        []
+                        [ text ("Director: " ++ film.director) ]
+                    , h3
+                        []
+                        [ text "Description" ]
+                    , p
+                        []
+                        [ text film.description ]
                     ]
                 ]
