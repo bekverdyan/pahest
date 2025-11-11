@@ -13,6 +13,7 @@ suite =
         [ decoderTests
         , updateTests
         , errorToStringTests
+        , searchTests
         ]
 
 
@@ -149,7 +150,7 @@ updateTests =
             \_ ->
                 let
                     initialModel =
-                        { films = [], status = Loading }
+                        { films = [], status = Loading, searchQuery = "" }
 
                     films =
                         [ { id = "1"
@@ -193,7 +194,7 @@ updateTests =
             \_ ->
                 let
                     initialModel =
-                        { films = [], status = Loading }
+                        { films = [], status = Loading, searchQuery = "" }
 
                     msg =
                         GotFilms (Err Http.NetworkError)
@@ -268,4 +269,154 @@ errorToStringTests =
                         Main.errorToString error
                 in
                 Expect.equal result "Bad body: Invalid JSON"
+        ]
+
+
+searchTests : Test
+searchTests =
+    describe "Search Functionality Tests"
+        [ test "updates search query on SearchInput message" <|
+            \_ ->
+                let
+                    initialModel =
+                        { films = [], status = Loading, searchQuery = "" }
+
+                    msg =
+                        SearchInput "inception"
+
+                    ( newModel, _ ) =
+                        Main.update msg initialModel
+                in
+                Expect.equal newModel.searchQuery "inception"
+        , test "filters films by title (case insensitive)" <|
+            \_ ->
+                let
+                    films =
+                        [ { id = "1"
+                          , title = "Inception"
+                          , year = 2010
+                          , director = "Christopher Nolan"
+                          , genre = "Sci-Fi"
+                          , rating = 8.8
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        , { id = "2"
+                          , title = "The Matrix"
+                          , year = 1999
+                          , director = "Wachowski"
+                          , genre = "Sci-Fi"
+                          , rating = 8.7
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        ]
+
+                    filtered =
+                        Main.filterFilms "inception" films
+                in
+                Expect.equal (List.length filtered) 1
+        , test "filters films by director (case insensitive)" <|
+            \_ ->
+                let
+                    films =
+                        [ { id = "1"
+                          , title = "Inception"
+                          , year = 2010
+                          , director = "Christopher Nolan"
+                          , genre = "Sci-Fi"
+                          , rating = 8.8
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        , { id = "2"
+                          , title = "The Dark Knight"
+                          , year = 2008
+                          , director = "Christopher Nolan"
+                          , genre = "Action"
+                          , rating = 9.0
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        ]
+
+                    filtered =
+                        Main.filterFilms "nolan" films
+                in
+                Expect.equal (List.length filtered) 2
+        , test "filters films by genre (case insensitive)" <|
+            \_ ->
+                let
+                    films =
+                        [ { id = "1"
+                          , title = "Inception"
+                          , year = 2010
+                          , director = "Christopher Nolan"
+                          , genre = "Sci-Fi"
+                          , rating = 8.8
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        , { id = "2"
+                          , title = "Pulp Fiction"
+                          , year = 1994
+                          , director = "Quentin Tarantino"
+                          , genre = "Crime"
+                          , rating = 8.9
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        ]
+
+                    filtered =
+                        Main.filterFilms "sci-fi" films
+                in
+                Expect.equal (List.length filtered) 1
+        , test "returns all films with empty search query" <|
+            \_ ->
+                let
+                    films =
+                        [ { id = "1"
+                          , title = "Inception"
+                          , year = 2010
+                          , director = "Christopher Nolan"
+                          , genre = "Sci-Fi"
+                          , rating = 8.8
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        , { id = "2"
+                          , title = "The Matrix"
+                          , year = 1999
+                          , director = "Wachowski"
+                          , genre = "Sci-Fi"
+                          , rating = 8.7
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        ]
+
+                    filtered =
+                        Main.filterFilms "" films
+                in
+                Expect.equal (List.length filtered) 2
+        , test "returns empty list when no films match" <|
+            \_ ->
+                let
+                    films =
+                        [ { id = "1"
+                          , title = "Inception"
+                          , year = 2010
+                          , director = "Christopher Nolan"
+                          , genre = "Sci-Fi"
+                          , rating = 8.8
+                          , description = "Test"
+                          , poster = "test.jpg"
+                          }
+                        ]
+
+                    filtered =
+                        Main.filterFilms "nonexistent" films
+                in
+                Expect.equal (List.length filtered) 0
         ]

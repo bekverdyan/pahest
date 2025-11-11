@@ -1,8 +1,9 @@
 module Main exposing (..)
 
 import Browser
-import Html exposing (Html, div, h1, h2, h3, p, img, text)
-import Html.Attributes exposing (style, src, alt)
+import Html exposing (Html, div, h1, h2, h3, p, img, input, text)
+import Html.Attributes exposing (style, src, alt, placeholder, value)
+import Html.Events exposing (onInput)
 import Http
 import Json.Decode as Decode exposing (Decoder, field, string, int, float)
 
@@ -38,6 +39,7 @@ type alias Film =
 type alias Model =
     { films : List Film
     , status : Status
+    , searchQuery : String
     }
 
 
@@ -49,7 +51,7 @@ type Status
 
 init : () -> ( Model, Cmd Msg )
 init _ =
-    ( { films = [], status = Loading }
+    ( { films = [], status = Loading, searchQuery = "" }
     , fetchFilms
     )
 
@@ -59,6 +61,7 @@ init _ =
 
 type Msg
     = GotFilms (Result Http.Error (List Film))
+    | SearchInput String
 
 
 update : Msg -> Model -> ( Model, Cmd Msg )
@@ -71,6 +74,9 @@ update msg model =
 
                 Err error ->
                     ( { model | status = Failure error }, Cmd.none )
+
+        SearchInput query ->
+            ( { model | searchQuery = query }, Cmd.none )
 
 
 -- SUBSCRIPTIONS
@@ -113,6 +119,25 @@ filmDecoder =
 -- HELPERS
 
 
+filterFilms : String -> List Film -> List Film
+filterFilms query films =
+    if String.isEmpty query then
+        films
+
+    else
+        let
+            lowerQuery =
+                String.toLower query
+        in
+        List.filter
+            (\film ->
+                String.contains lowerQuery (String.toLower film.title)
+                    || String.contains lowerQuery (String.toLower film.director)
+                    || String.contains lowerQuery (String.toLower film.genre)
+            )
+            films
+
+
 errorToString : Http.Error -> String
 errorToString error =
     case error of
@@ -146,10 +171,34 @@ view model =
         [ h1
             [ style "text-align" "center"
             , style "color" "#333"
-            , style "margin-bottom" "40px"
+            , style "margin-bottom" "20px"
             ]
             [ text "Film Store" ]
+        , viewSearchBar model
         , viewContent model
+        ]
+
+
+viewSearchBar : Model -> Html Msg
+viewSearchBar model =
+    div
+        [ style "max-width" "600px"
+        , style "margin" "0 auto 30px auto"
+        ]
+        [ input
+            [ placeholder "Search films by title, director, or genre..."
+            , value model.searchQuery
+            , onInput SearchInput
+            , style "width" "100%"
+            , style "padding" "12px 20px"
+            , style "font-size" "16px"
+            , style "border" "2px solid #ddd"
+            , style "border-radius" "25px"
+            , style "outline" "none"
+            , style "box-sizing" "border-box"
+            , style "transition" "border-color 0.3s"
+            ]
+            []
         ]
 
 
@@ -190,14 +239,28 @@ viewContent model =
                 ]
 
         Success ->
-            div
-                [ style "display" "grid"
-                , style "grid-template-columns" "repeat(auto-fill, minmax(300px, 1fr))"
-                , style "gap" "20px"
-                , style "max-width" "1200px"
-                , style "margin" "0 auto"
-                ]
-                (List.map viewFilmCard model.films)
+            let
+                filteredFilms =
+                    filterFilms model.searchQuery model.films
+            in
+            if List.isEmpty filteredFilms then
+                div
+                    [ style "text-align" "center"
+                    , style "padding" "40px"
+                    , style "font-size" "18px"
+                    , style "color" "#666"
+                    ]
+                    [ text ("No films found matching \"" ++ model.searchQuery ++ "\"") ]
+
+            else
+                div
+                    [ style "display" "grid"
+                    , style "grid-template-columns" "repeat(auto-fill, minmax(300px, 1fr))"
+                    , style "gap" "20px"
+                    , style "max-width" "1200px"
+                    , style "margin" "0 auto"
+                    ]
+                    (List.map viewFilmCard filteredFilms)
 
 
 viewFilmCard : Film -> Html Msg
