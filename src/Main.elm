@@ -151,19 +151,19 @@ errorToString : Http.Error -> String
 errorToString error =
     case error of
         Http.BadUrl url ->
-            "Bad URL: " ++ url
+            "Неверный URL: " ++ url
 
         Http.Timeout ->
-            "Request timed out"
+            "Превышено время ожидания запроса"
 
         Http.NetworkError ->
-            "Network error - check if json-server is running on port 3000"
+            "Сетевая ошибка - проверьте, запущен ли json-server на порту 3000"
 
         Http.BadStatus status ->
-            "Bad status: " ++ String.fromInt status
+            "Неверный статус: " ++ String.fromInt status
 
         Http.BadBody body ->
-            "Bad body: " ++ body
+            "Неверное тело ответа: " ++ body
 
 
 -- VIEW
@@ -177,7 +177,7 @@ view model =
             []
             [ h1
                 []
-                [ text "Film Store" ]
+                [ text "Магазин фильмов" ]
             ]
         , viewSearchBar model
         , viewContent model
@@ -188,7 +188,7 @@ view model =
 viewSearchBar : Model -> Html Msg
 viewSearchBar model =
     input
-        [ placeholder "Search films by title, director, or genre..."
+        [ placeholder "Поиск фильмов по названию, режиссёру или жанру..."
         , value model.searchQuery
         , onInput SearchInput
         ]
@@ -201,14 +201,14 @@ viewContent model =
         Loading ->
             p
                 []
-                [ text "Loading films..." ]
+                [ text "Загрузка фильмов..." ]
 
         Failure error ->
             article
                 []
                 [ h2
                     []
-                    [ text "Failed to load films" ]
+                    [ text "Не удалось загрузить фильмы" ]
                 , p
                     []
                     [ text (errorToString error) ]
@@ -222,7 +222,7 @@ viewContent model =
             if List.isEmpty filteredFilms then
                 p
                     []
-                    [ text ("No films found matching \"" ++ model.searchQuery ++ "\"") ]
+                    [ text ("Фильмы, соответствующие \"" ++ model.searchQuery ++ "\", не найдены") ]
 
             else
                 section
@@ -251,7 +251,7 @@ viewFilmCard film =
                 [ text (String.fromInt film.year ++ " • ★ " ++ String.fromFloat film.rating) ]
             , p
                 []
-                [ text ("Director: " ++ film.director) ]
+                [ text ("Режиссёр: " ++ film.director) ]
             , p
                 [ style "font-weight" "bold" ]
                 [ text film.genre ]
@@ -295,13 +295,13 @@ viewPopup model =
                         []
                     , p
                         []
-                        [ text ("Year: " ++ String.fromInt film.year ++ " • Rating: ★ " ++ String.fromFloat film.rating ++ " • Genre: " ++ film.genre) ]
+                        [ text ("Год: " ++ String.fromInt film.year ++ " • Рейтинг: ★ " ++ String.fromFloat film.rating ++ " • Жанр: " ++ film.genre) ]
                     , p
                         []
-                        [ text ("Director: " ++ film.director) ]
+                        [ text ("Режиссёр: " ++ film.director) ]
                     , h3
                         []
-                        [ text "Description" ]
+                        [ text "Описание" ]
                     , p
                         []
                         [ text film.description ]
