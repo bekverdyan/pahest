@@ -49,6 +49,356 @@
       "rating": 8.8,
       "description": "The presidencies of Kennedy and Johnson, the Vietnam War, and other historical events unfold from the perspective of an Alabama man.",
       "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Inception",
+      "year": 2010,
+      "director": "Christopher Nolan",
+      "genre": "Sci-Fi",
+      "rating": 8.8,
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
+      "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+    },
+    {
+      "id": 7,
+      "title": "The Matrix",
+      "year": 1999,
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "genre": "Sci-Fi",
+      "rating": 8.7,
+      "description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Goodfellas",
+      "year": 1990,
+      "director": "Martin Scorsese",
+      "genre": "Crime",
+      "rating": 8.7,
+      "description": "The story of Henry Hill and his life in the mob, covering his relationship with his wife and his partners in crime.",
+      "poster": "https://image.tmdb.org/t/p/w500/aKuFiU82s5ISJpGZp7YkIr3kCUd.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Interstellar",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "genre": "Sci-Fi",
+      "rating": 8.6,
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "id": 10,
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "director": "Jonathan Demme",
+      "genre": "Thriller",
+      "rating": 8.6,
+      "description": "A young FBI cadet must receive the help of an incarcerated cannibal killer to catch another serial killer.",
+      "poster": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Fight Club",
+      "year": 1999,
+      "director": "David Fincher",
+      "genre": "Drama",
+      "rating": 8.5,
+      "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club.",
+      "poster": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+    },
+    {
+      "id": 12,
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "director": "Peter Jackson",
+      "genre": "Fantasy",
+      "rating": 8.8,
+      "description": "A meek Hobbit and eight companions set out on a journey to destroy the One Ring and the dark lord Sauron.",
+      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Star Wars: Episode V - The Empire Strikes Back",
+      "year": 1980,
+      "director": "Irvin Kershner",
+      "genre": "Sci-Fi",
+      "rating": 8.7,
+      "description": "After the Rebels are brutally overpowered by the Empire, Luke Skywalker begins Jedi training with Yoda.",
+      "poster": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Parasite",
+      "year": 2019,
+      "director": "Bong Joon Ho",
+      "genre": "Thriller",
+      "rating": 8.6,
+      "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Gladiator",
+      "year": 2000,
+      "director": "Ridley Scott",
+      "genre": "Action",
+      "rating": 8.5,
+      "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+      "poster": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg"
+    },
+    {
+      "id": 16,
+      "title": "The Prestige",
+      "year": 2006,
+      "director": "Christopher Nolan",
+      "genre": "Mystery",
+      "rating": 8.5,
+      "description": "Two stage magicians engage in competitive one-upmanship in an attempt to create the ultimate stage illusion.",
+      "poster": "https://image.tmdb.org/t/p/w500/tRNlZbgNCNOpLpbPEz5L8G8A0JN.jpg"
+    },
+    {
+      "id": 17,
+      "title": "The Departed",
+      "year": 2006,
+      "director": "Martin Scorsese",
+      "genre": "Crime",
+      "rating": 8.5,
+      "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in Boston.",
+      "poster": "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Whiplash",
+      "year": 2014,
+      "director": "Damien Chazelle",
+      "genre": "Drama",
+      "rating": 8.5,
+      "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing.",
+      "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+    },
+    {
+      "id": 19,
+      "title": "The Green Mile",
+      "year": 1999,
+      "director": "Frank Darabont",
+      "genre": "Drama",
+      "rating": 8.6,
+      "description": "The lives of guards on Death Row are affected by one of their charges: a black man accused of child murder and rape, yet who has a mysterious gift.",
+      "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Spirited Away",
+      "year": 2001,
+      "director": "Hayao Miyazaki",
+      "genre": "Animation",
+      "rating": 8.6,
+      "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits.",
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Schindler's List",
+      "year": 1993,
+      "director": "Steven Spielberg",
+      "genre": "Drama",
+      "rating": 9.0,
+      "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce.",
+      "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Saving Private Ryan",
+      "year": 1998,
+      "director": "Steven Spielberg",
+      "genre": "War",
+      "rating": 8.6,
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "poster": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
+    },
+    {
+      "id": 23,
+      "title": "The Usual Suspects",
+      "year": 1995,
+      "director": "Bryan Singer",
+      "genre": "Mystery",
+      "rating": 8.5,
+      "description": "A sole survivor tells of the twisty events leading up to a horrific gun battle on a boat, which began when five criminals met at a seemingly random police lineup.",
+      "poster": "https://image.tmdb.org/t/p/w500/9aCopSUitS92xK7jHQGGcq47eO5.jpg"
+    },
+    {
+      "id": 24,
+      "title": "The Lion King",
+      "year": 1994,
+      "director": "Roger Allers, Rob Minkoff",
+      "genre": "Animation",
+      "rating": 8.5,
+      "description": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
+    },
+    {
+      "id": 25,
+      "title": "Back to the Future",
+      "year": 1985,
+      "director": "Robert Zemeckis",
+      "genre": "Sci-Fi",
+      "rating": 8.5,
+      "description": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean.",
+      "poster": "https://image.tmdb.org/t/p/w500/fNOH9f1aA7XRTzl1sAOx9iF553Q.jpg"
+    },
+    {
+      "id": 26,
+      "title": "The Pianist",
+      "year": 2002,
+      "director": "Roman Polanski",
+      "genre": "Drama",
+      "rating": 8.5,
+      "description": "A Polish Jewish musician struggles to survive the destruction of the Warsaw ghetto of World War II.",
+      "poster": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
+    },
+    {
+      "id": 27,
+      "title": "Léon: The Professional",
+      "year": 1994,
+      "director": "Luc Besson",
+      "genre": "Action",
+      "rating": 8.5,
+      "description": "12-year-old Mathilda is reluctantly taken in by Léon, a professional assassin, after her family is murdered.",
+      "poster": "https://image.tmdb.org/t/p/w500/yI6X2cCM5YPJtxMhUd3dPGqDAhw.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Terminator 2: Judgment Day",
+      "year": 1991,
+      "director": "James Cameron",
+      "genre": "Action",
+      "rating": 8.5,
+      "description": "A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten-year-old son from a more advanced cyborg.",
+      "poster": "https://image.tmdb.org/t/p/w500/5M0j0B18abtBI5gi2RhfjjurTqb.jpg"
+    },
+    {
+      "id": 29,
+      "title": "American History X",
+      "year": 1998,
+      "director": "Tony Kaye",
+      "genre": "Drama",
+      "rating": 8.5,
+      "description": "A former neo-nazi skinhead tries to prevent his younger brother from going down the same wrong path that he did.",
+      "poster": "https://image.tmdb.org/t/p/w500/c2gsmSQ2Cqv8zViR3NKoyGxUNqa.jpg"
+    },
+    {
+      "id": 30,
+      "title": "The Lives of Others",
+      "year": 2006,
+      "director": "Florian Henckel von Donnersmarck",
+      "genre": "Thriller",
+      "rating": 8.4,
+      "description": "In 1984 East Berlin, an agent of the secret police conducting surveillance on a writer and his lover finds himself becoming increasingly absorbed by their lives.",
+      "poster": "https://image.tmdb.org/t/p/w500/chhrC72dTkMfE1D09needle1pWu.jpg"
+    },
+    {
+      "id": 31,
+      "title": "Apocalypse Now",
+      "year": 1979,
+      "director": "Francis Ford Coppola",
+      "genre": "War",
+      "rating": 8.4,
+      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel.",
+      "poster": "https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
+    },
+    {
+      "id": 32,
+      "title": "Cinema Paradiso",
+      "year": 1988,
+      "director": "Giuseppe Tornatore",
+      "genre": "Drama",
+      "rating": 8.5,
+      "description": "A filmmaker recalls his childhood when falling in love with the pictures at the cinema of his home village.",
+      "poster": "https://image.tmdb.org/t/p/w500/gCI2AeMV4IHSewhJkzsur5MEp6R.jpg"
+    },
+    {
+      "id": 33,
+      "title": "City of God",
+      "year": 2002,
+      "director": "Fernando Meirelles, Kátia Lund",
+      "genre": "Crime",
+      "rating": 8.6,
+      "description": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin.",
+      "poster": "https://image.tmdb.org/t/p/w500/gCqnQaq8T4CfioP9uETLx9iMJF4.jpg"
+    },
+    {
+      "id": 34,
+      "title": "Once Upon a Time in the West",
+      "year": 1968,
+      "director": "Sergio Leone",
+      "genre": "Western",
+      "rating": 8.5,
+      "description": "A mysterious stranger joins forces with a notorious desperado to protect a beautiful widow from a ruthless assassin.",
+      "poster": "https://image.tmdb.org/t/p/w500/qbYgqOczabWNn2XKwgMtVrntD6P.jpg"
+    },
+    {
+      "id": 35,
+      "title": "Alien",
+      "year": 1979,
+      "director": "Ridley Scott",
+      "genre": "Sci-Fi",
+      "rating": 8.4,
+      "description": "After a space merchant vessel receives an unknown transmission as a distress call, one of the crew is attacked by a mysterious life form.",
+      "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
+    },
+    {
+      "id": 36,
+      "title": "Casablanca",
+      "year": 1942,
+      "director": "Michael Curtiz",
+      "genre": "Romance",
+      "rating": 8.5,
+      "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis.",
+      "poster": "https://image.tmdb.org/t/p/w500/5K7cOHoay2mZusSLezBOY0Qxh8a.jpg"
+    },
+    {
+      "id": 37,
+      "title": "Modern Times",
+      "year": 1936,
+      "director": "Charlie Chaplin",
+      "genre": "Comedy",
+      "rating": 8.5,
+      "description": "The Tramp struggles to live in modern industrial society with the aid of a young homeless woman.",
+      "poster": "https://image.tmdb.org/t/p/w500/8VeYVap2vD1hlQvAvb5AzNsg5EQ.jpg"
+    },
+    {
+      "id": 38,
+      "title": "Psycho",
+      "year": 1960,
+      "director": "Alfred Hitchcock",
+      "genre": "Thriller",
+      "rating": 8.5,
+      "description": "A Phoenix secretary embezzles money and runs away, but at a remote motel she encounters a young man whose disturbed mind makes him more dangerous.",
+      "poster": "https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg"
+    },
+    {
+      "id": 39,
+      "title": "Rear Window",
+      "year": 1954,
+      "director": "Alfred Hitchcock",
+      "genre": "Thriller",
+      "rating": 8.5,
+      "description": "A wheelchair-bound photographer spies on his neighbors and becomes convinced one of them has committed murder.",
+      "poster": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg"
+    },
+    {
+      "id": 40,
+      "title": "The Intouchables",
+      "year": 2011,
+      "director": "Olivier Nakache, Éric Toledano",
+      "genre": "Comedy",
+      "rating": 8.5,
+      "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+      "poster": "https://image.tmdb.org/t/p/w500/4mFsNQwbD0F237Tx7gAPotd0nbJ.jpg"
     }
   ]
 }
