@@ -228,7 +228,7 @@
       "genre": "Mystery",
       "rating": 8.5,
       "description": "A sole survivor tells of the twisty events leading up to a horrific gun battle on a boat, which began when five criminals met at a seemingly random police lineup.",
-      "poster": "https://image.tmdb.org/t/p/w500/9aCopSUitS92xK7jHQGGcq47eO5.jpg"
+      "poster": "https://dummyimage.com/300x450/34495E/ffffff&text=The+Usual+Suspects"
     },
     {
       "id": 24,
@@ -288,7 +288,7 @@
       "genre": "Drama",
       "rating": 8.5,
       "description": "A former neo-nazi skinhead tries to prevent his younger brother from going down the same wrong path that he did.",
-      "poster": "https://image.tmdb.org/t/p/w500/c2gsmSQ2Cqv8zViR3NKoyGxUNqa.jpg"
+      "poster": "https://dummyimage.com/300x450/3498DB/ffffff&text=American+History+X"
     },
     {
       "id": 30,
@@ -298,7 +298,7 @@
       "genre": "Thriller",
       "rating": 8.4,
       "description": "In 1984 East Berlin, an agent of the secret police conducting surveillance on a writer and his lover finds himself becoming increasingly absorbed by their lives.",
-      "poster": "https://image.tmdb.org/t/p/w500/chhrC72dTkMfE1D09needle1pWu.jpg"
+      "poster": "https://dummyimage.com/300x450/8E44AD/ffffff&text=The+Lives+of+Others"
     },
     {
       "id": 31,
@@ -368,7 +368,7 @@
       "genre": "Comedy",
       "rating": 8.5,
       "description": "The Tramp struggles to live in modern industrial society with the aid of a young homeless woman.",
-      "poster": "https://image.tmdb.org/t/p/w500/8VeYVap2vD1hlQvAvb5AzNsg5EQ.jpg"
+      "poster": "https://dummyimage.com/300x450/F39C12/ffffff&text=Modern+Times"
     },
     {
       "id": 38,
@@ -398,7 +398,7 @@
       "genre": "Comedy",
       "rating": 8.5,
       "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
-      "poster": "https://image.tmdb.org/t/p/w500/4mFsNQwbD0F237Tx7gAPotd0nbJ.jpg"
+      "poster": "https://dummyimage.com/300x450/F39C12/ffffff&text=The+Intouchables"
     }
   ]
 }
