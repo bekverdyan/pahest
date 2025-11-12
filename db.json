@@ -26,9 +26,29 @@
       "year": 2008,
       "director": "Christopher Nolan",
       "genre": "Action",
-      "rating": 9.0,
+      "rating": 9,
       "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests.",
       "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+    },
+    {
+      "id": 46,
+      "title": "Кавказская пленница",
+      "year": 1966,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.6,
+      "description": "Студент Шурик приезжает на Кавказ изучать местные обычаи и случайно спасает девушку от похищения для принудительного замужества.",
+      "poster": "https://resizer.mail.ru/p/d1f5f054-19f1-5f9f-b09a-558a19b5e104/AQACpqlnr9unG3bXws_Ca5Cj_cMrdRlERFPY5ChbhVfc0NJjv_FrvzdaPNabL7_ZZ_shwekTNArVJqBaIN6odulMhyU.webp"
+    },
+    {
+      "id": 21,
+      "title": "Schindler's List",
+      "year": 1993,
+      "director": "Steven Spielberg",
+      "genre": "Drama",
+      "rating": 9,
+      "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce.",
+      "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
     },
     {
       "id": 4,
@@ -51,6 +71,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
     },
     {
+      "id": 43,
+      "title": "Иван Васильевич меняет профессию",
+      "year": 1973,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.7,
+      "description": "Инженер-изобретатель создаёт машину времени, которая переносит управдома и вора-рецидивиста в XVI век, а Ивана Грозного - в современную Москву.",
+      "poster": "https://resizer.mail.ru/p/c30d46f4-4a16-55b1-bce6-e7aca50e3161/AQACIbfjFhnsddJ6Gnj-68bIlcX5EbVObpABb1VuZVK_wAC2g3jwuGJrsUAjl-HUNyjO80cJa3bPNfcCqJ0rn4c2Fgs.webp"
+    },
+    {
       "id": 6,
       "title": "Inception",
       "year": 2010,
@@ -59,6 +89,16 @@
       "rating": 8.8,
       "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
       "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+    },
+    {
+      "id": 50,
+      "title": "Золотой телёнок",
+      "year": 1968,
+      "director": "Михаил Швейцер",
+      "genre": "Комедия",
+      "rating": 8.2,
+      "description": "Авантюрист Остап Бендер отправляется на поиски подпольного миллионера Корейко, чтобы отобрать у него деньги.",
+      "poster": "https://resizer.mail.ru/p/709dc2ea-fb84-59c4-a0cb-49fe2c299cde/AQACHVIVQIx_QXSg0IXmIFW88xCTNmJTeOd_1bn69uV_FTHNqnLmzVNuSQMVImGucnVilGGKD-jewe1EpwPFHs0lnDE.webp"
     },
     {
       "id": 7,
@@ -71,6 +111,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
     },
     {
+      "id": 45,
+      "title": "Операция Ы и другие приключения Шурика",
+      "year": 1965,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.7,
+      "description": "Три истории о приключениях студента Шурика: подготовка к экзамену, работа на стройке и разоблачение воров на складе.",
+      "poster": "https://resizer.mail.ru/p/1e6b834e-c6ff-54b9-ab72-e765e7f806cf/AQACqeu1hRj1aEK191MHiv7-InXJS2x4A2C3T_F7NKcRrwcdCGW-QBO8-k0BFBw6P7TFNuKsAPrnwqhHxxlHWxLJv4k.webp"
+    },
+    {
       "id": 8,
       "title": "Goodfellas",
       "year": 1990,
@@ -79,46 +129,6 @@
       "rating": 8.7,
       "description": "The story of Henry Hill and his life in the mob, covering his relationship with his wife and his partners in crime.",
       "poster": "https://image.tmdb.org/t/p/w500/aKuFiU82s5ISJpGZp7YkIr3kCUd.jpg"
-    },
-    {
-      "id": 9,
-      "title": "Interstellar",
-      "year": 2014,
-      "director": "Christopher Nolan",
-      "genre": "Sci-Fi",
-      "rating": 8.6,
-      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
-      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
-    },
-    {
-      "id": 10,
-      "title": "The Silence of the Lambs",
-      "year": 1991,
-      "director": "Jonathan Demme",
-      "genre": "Thriller",
-      "rating": 8.6,
-      "description": "A young FBI cadet must receive the help of an incarcerated cannibal killer to catch another serial killer.",
-      "poster": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
-    },
-    {
-      "id": 11,
-      "title": "Fight Club",
-      "year": 1999,
-      "director": "David Fincher",
-      "genre": "Drama",
-      "rating": 8.5,
-      "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club.",
-      "poster": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
-    },
-    {
-      "id": 12,
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "year": 2001,
-      "director": "Peter Jackson",
-      "genre": "Fantasy",
-      "rating": 8.8,
-      "description": "A meek Hobbit and eight companions set out on a journey to destroy the One Ring and the dark lord Sauron.",
-      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
     },
     {
       "id": 13,
@@ -131,6 +141,36 @@
       "poster": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg"
     },
     {
+      "id": 9,
+      "title": "Interstellar",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "genre": "Sci-Fi",
+      "rating": 8.6,
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "id": 48,
+      "title": "Белое солнце пустыни",
+      "year": 1970,
+      "director": "Владимир Мотыль",
+      "genre": "Боевик",
+      "rating": 8.3,
+      "description": "Красноармеец Сухов по пути домой в Среднюю Азию освобождает гарем местного бандита и защищает женщин от его мести.",
+      "poster": "https://resizer.mail.ru/p/3649a86b-9079-5306-91d8-e94070666223/AQACTJeTFn4d2RL3eqvgU4Kx8AUrc41gWPcF7EKLN-Y1u5-VWNQPSzvITxg134CgJNfeoJZpIjwwHwTbM3KJDkv2Nkw.webp"
+    },
+    {
+      "id": 10,
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "director": "Jonathan Demme",
+      "genre": "Thriller",
+      "rating": 8.6,
+      "description": "A young FBI cadet must receive the help of an incarcerated cannibal killer to catch another serial killer.",
+      "poster": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+    },
+    {
       "id": 14,
       "title": "Parasite",
       "year": 2019,
@@ -139,6 +179,76 @@
       "rating": 8.6,
       "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
       "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+    },
+    {
+      "id": 19,
+      "title": "The Green Mile",
+      "year": 1999,
+      "director": "Frank Darabont",
+      "genre": "Drama",
+      "rating": 8.6,
+      "description": "The lives of guards on Death Row are affected by one of their charges: a black man accused of child murder and rape, yet who has a mysterious gift.",
+      "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg"
+    },
+    {
+      "id": 44,
+      "title": "Бриллиантовая рука",
+      "year": 1968,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.5,
+      "description": "Советский служащий случайно становится курьером контрабандистов, когда на его руку в гипсе надевают драгоценности.",
+      "poster": "https://resizer.mail.ru/p/2bbae1db-91d7-5a7c-94e0-496467b7d5ff/AQAChQ4lhxOGLOerHXxsZt9DGJsgffzGCBWER_lu9vEh4FJZQod6Gc2PoeokDX2H52sjErCaxPEt_x1sr6FN0fTdx6k.webp"
+    },
+    {
+      "id": 20,
+      "title": "Spirited Away",
+      "year": 2001,
+      "director": "Hayao Miyazaki",
+      "genre": "Animation",
+      "rating": 8.6,
+      "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits.",
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Saving Private Ryan",
+      "year": 1998,
+      "director": "Steven Spielberg",
+      "genre": "War",
+      "rating": 8.6,
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "poster": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
+    },
+    {
+      "id": 33,
+      "title": "City of God",
+      "year": 2002,
+      "director": "Fernando Meirelles, Kátia Lund",
+      "genre": "Crime",
+      "rating": 8.6,
+      "description": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin.",
+      "poster": "https://image.tmdb.org/t/p/w500/gCqnQaq8T4CfioP9uETLx9iMJF4.jpg"
+    },
+    {
+      "id": 47,
+      "title": "Джентльмены удачи",
+      "year": 1971,
+      "director": "Александр Серый",
+      "genre": "Комедия",
+      "rating": 8.5,
+      "description": "Заведующий детским садом, похожий на главаря банды, помогает милиции разыскать украденный золотой шлем Александра Македонского.",
+      "poster": "https://resizer.mail.ru/p/90295069-7685-5031-9d82-8ae6c17f3451/AQAChHhuqlXyoPbCXyCKMoFIlrpvC8f-fP8AVjyniVTp5aDDKuUENEIe1e6BoOhvY_sU7PA6kyjqocSZD_1CJcIboy0.webp"
+    },
+    {
+      "id": 11,
+      "title": "Fight Club",
+      "year": 1999,
+      "director": "David Fincher",
+      "genre": "Drama",
+      "rating": 8.5,
+      "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club.",
+      "poster": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
     },
     {
       "id": 15,
@@ -161,6 +271,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/tRNlZbgNCNOpLpbPEz5L8G8A0JN.jpg"
     },
     {
+      "id": 53,
+      "title": "Покровские ворота",
+      "year": 1982,
+      "director": "Михаил Козаков",
+      "genre": "Комедия",
+      "rating": 8.5,
+      "description": "История молодого человека, приехавшего в Москву и поселившегося в коммунальной квартире с колоритными соседями.",
+      "poster": "https://resizer.mail.ru/p/ea443b22-f44f-566e-982b-8995cdf2f3ee/AQACZBS6jCQKmuYhFEWm8JeXy074QqeM3idtrn9gk3CraNiD1UmCoD9rSCIPG3HBGHEPPBrzJO0nvuf1qtgbWrsNZ6w.webp"
+    },
+    {
       "id": 17,
       "title": "The Departed",
       "year": 2006,
@@ -181,46 +301,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
     },
     {
-      "id": 19,
-      "title": "The Green Mile",
-      "year": 1999,
-      "director": "Frank Darabont",
-      "genre": "Drama",
-      "rating": 8.6,
-      "description": "The lives of guards on Death Row are affected by one of their charges: a black man accused of child murder and rape, yet who has a mysterious gift.",
-      "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg"
-    },
-    {
-      "id": 20,
-      "title": "Spirited Away",
-      "year": 2001,
-      "director": "Hayao Miyazaki",
-      "genre": "Animation",
-      "rating": 8.6,
-      "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits.",
-      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
-    },
-    {
-      "id": 21,
-      "title": "Schindler's List",
-      "year": 1993,
-      "director": "Steven Spielberg",
-      "genre": "Drama",
-      "rating": 9.0,
-      "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce.",
-      "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
-    },
-    {
-      "id": 22,
-      "title": "Saving Private Ryan",
-      "year": 1998,
-      "director": "Steven Spielberg",
-      "genre": "War",
-      "rating": 8.6,
-      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
-      "poster": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
-    },
-    {
       "id": 23,
       "title": "The Usual Suspects",
       "year": 1995,
@@ -229,6 +309,16 @@
       "rating": 8.5,
       "description": "A sole survivor tells of the twisty events leading up to a horrific gun battle on a boat, which began when five criminals met at a seemingly random police lineup.",
       "poster": "https://dummyimage.com/300x450/34495E/ffffff&text=The+Usual+Suspects"
+    },
+    {
+      "id": 51,
+      "title": "Служебный роман",
+      "year": 1977,
+      "director": "Эльдар Рязанов",
+      "genre": "Комедия",
+      "rating": 8.4,
+      "description": "Робкий статистик влюбляется в свою строгую начальницу и пытается изменить её отношение к себе.",
+      "poster": "https://resizer.mail.ru/p/8b21aa15-5343-5586-b574-473a57eff618/AQACt2rhJGNLTngL8R3Sm4lhXYsmpSOKepDcVbQB5d3FoONpqyUJN3gzDSRTkmi9tKhtUN9Uh0-1LTx5AsiMxCkWDBw.webp"
     },
     {
       "id": 24,
@@ -261,6 +351,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
     },
     {
+      "id": 54,
+      "title": "Двенадцать стульев",
+      "year": 1971,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.4,
+      "description": "Остап Бендер и Киса Воробьянинов отправляются на поиски стульев из гарнитура, в одном из которых спрятаны драгоценности.",
+      "poster": "https://resizer.mail.ru/p/be43c245-f74d-51dd-8d0b-584bd1f3dc13/AQACOk_2Xj0Wax-5122-SMA6XTwF7aBCL8TENlYyWhp4leMuZjODLLheX_c8O-tj8yTyAYzDlOBnG5w6ZxNSjryw7SQ.webp"
+    },
+    {
       "id": 27,
       "title": "Léon: The Professional",
       "year": 1994,
@@ -291,24 +391,14 @@
       "poster": "https://dummyimage.com/300x450/3498DB/ffffff&text=American+History+X"
     },
     {
-      "id": 30,
-      "title": "The Lives of Others",
-      "year": 2006,
-      "director": "Florian Henckel von Donnersmarck",
-      "genre": "Thriller",
-      "rating": 8.4,
-      "description": "In 1984 East Berlin, an agent of the secret police conducting surveillance on a writer and his lover finds himself becoming increasingly absorbed by their lives.",
-      "poster": "https://dummyimage.com/300x450/8E44AD/ffffff&text=The+Lives+of+Others"
-    },
-    {
-      "id": 31,
-      "title": "Apocalypse Now",
-      "year": 1979,
-      "director": "Francis Ford Coppola",
-      "genre": "War",
-      "rating": 8.4,
-      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel.",
-      "poster": "https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
+      "id": 41,
+      "title": "Брат",
+      "year": 1997,
+      "director": "Алексей Балабанов",
+      "genre": "Драма",
+      "rating": 8.3,
+      "description": "Данила Багров возвращается из армии и приезжает в Петербург к старшему брату. Брат оказывается киллером, и Данила становится его помощником.",
+      "poster": "https://resizer.mail.ru/p/3ad13f2b-056a-5fc2-894f-d56e8f946c7a/AQACbtGlpVnKNJHdYlrCpJrKJ-2ZpHst08fjzGR0MW0FEh1eGAnEMc_tqsRLwYGw8-FBrRS4gfMzzchrLKBJXGuoXPI.webp"
     },
     {
       "id": 32,
@@ -321,16 +411,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/gCI2AeMV4IHSewhJkzsur5MEp6R.jpg"
     },
     {
-      "id": 33,
-      "title": "City of God",
-      "year": 2002,
-      "director": "Fernando Meirelles, Kátia Lund",
-      "genre": "Crime",
-      "rating": 8.6,
-      "description": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin.",
-      "poster": "https://image.tmdb.org/t/p/w500/gCqnQaq8T4CfioP9uETLx9iMJF4.jpg"
-    },
-    {
       "id": 34,
       "title": "Once Upon a Time in the West",
       "year": 1968,
@@ -341,16 +421,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/qbYgqOczabWNn2XKwgMtVrntD6P.jpg"
     },
     {
-      "id": 35,
-      "title": "Alien",
-      "year": 1979,
-      "director": "Ridley Scott",
-      "genre": "Sci-Fi",
-      "rating": 8.4,
-      "description": "After a space merchant vessel receives an unknown transmission as a distress call, one of the crew is attacked by a mysterious life form.",
-      "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
-    },
-    {
       "id": 36,
       "title": "Casablanca",
       "year": 1942,
@@ -359,6 +429,16 @@
       "rating": 8.5,
       "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis.",
       "poster": "https://image.tmdb.org/t/p/w500/5K7cOHoay2mZusSLezBOY0Qxh8a.jpg"
+    },
+    {
+      "id": 55,
+      "title": "Семнадцать мгновений весны",
+      "year": 1973,
+      "director": "Татьяна Лиознова",
+      "genre": "Детектив",
+      "rating": 8.9,
+      "description": "Советский разведчик Штирлиц работает под прикрытием в нацистской Германии в последние дни Второй мировой войны.",
+      "poster": "https://resizer.mail.ru/p/6ea82093-a3b0-5ea2-b7f9-090b0cf57d00/AQACNZh6JtKJe0AFwr4IqtAxJOpj4s4C8Yf9ziRzvXfautAzlUlF9X_pwOwuqNiEGhAefTXEnYePXuS-HcoddWHRAp4.webp"
     },
     {
       "id": 37,
@@ -391,96 +471,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg"
     },
     {
-      "id": 40,
-      "title": "The Intouchables",
-      "year": 2011,
-      "director": "Olivier Nakache, Éric Toledano",
-      "genre": "Comedy",
-      "rating": 8.5,
-      "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
-      "poster": "https://dummyimage.com/300x450/F39C12/ffffff&text=The+Intouchables"
-    },
-    {
-      "id": 41,
-      "title": "Брат",
-      "year": 1997,
-      "director": "Алексей Балабанов",
-      "genre": "Драма",
-      "rating": 8.3,
-      "description": "Данила Багров возвращается из армии и приезжает в Петербург к старшему брату. Брат оказывается киллером, и Данила становится его помощником.",
-      "poster": "https://resizer.mail.ru/p/3ad13f2b-056a-5fc2-894f-d56e8f946c7a/AQACbtGlpVnKNJHdYlrCpJrKJ-2ZpHst08fjzGR0MW0FEh1eGAnEMc_tqsRLwYGw8-FBrRS4gfMzzchrLKBJXGuoXPI.webp"
-    },
-    {
-      "id": 42,
-      "title": "Брат 2",
-      "year": 2000,
-      "director": "Алексей Балабанов",
-      "genre": "Драма",
-      "rating": 8.2,
-      "description": "Данила Багров отправляется в Америку, чтобы отомстить за убийство друга и спасти его близких от бандитов.",
-      "poster": "https://resizer.mail.ru/p/5574f4b6-3a41-5965-9ac8-1f81aae93b81/AQACBIzUQhom0zfXgENlhLLznQYMdqjPpNrJElrttwo9QHiGicyqshgzrJC0yjNcujKn16iI1TJ56fiBSDVA0UOiY-Q.webp"
-    },
-    {
-      "id": 43,
-      "title": "Иван Васильевич меняет профессию",
-      "year": 1973,
-      "director": "Леонид Гайдай",
-      "genre": "Комедия",
-      "rating": 8.7,
-      "description": "Инженер-изобретатель создаёт машину времени, которая переносит управдома и вора-рецидивиста в XVI век, а Ивана Грозного - в современную Москву.",
-      "poster": "https://resizer.mail.ru/p/c30d46f4-4a16-55b1-bce6-e7aca50e3161/AQACIbfjFhnsddJ6Gnj-68bIlcX5EbVObpABb1VuZVK_wAC2g3jwuGJrsUAjl-HUNyjO80cJa3bPNfcCqJ0rn4c2Fgs.webp"
-    },
-    {
-      "id": 44,
-      "title": "Бриллиантовая рука",
-      "year": 1968,
-      "director": "Леонид Гайдай",
-      "genre": "Комедия",
-      "rating": 8.5,
-      "description": "Советский служащий случайно становится курьером контрабандистов, когда на его руку в гипсе надевают драгоценности.",
-      "poster": "https://resizer.mail.ru/p/2bbae1db-91d7-5a7c-94e0-496467b7d5ff/AQAChQ4lhxOGLOerHXxsZt9DGJsgffzGCBWER_lu9vEh4FJZQod6Gc2PoeokDX2H52sjErCaxPEt_x1sr6FN0fTdx6k.webp"
-    },
-    {
-      "id": 45,
-      "title": "Операция Ы и другие приключения Шурика",
-      "year": 1965,
-      "director": "Леонид Гайдай",
-      "genre": "Комедия",
-      "rating": 8.7,
-      "description": "Три истории о приключениях студента Шурика: подготовка к экзамену, работа на стройке и разоблачение воров на складе.",
-      "poster": "https://resizer.mail.ru/p/1e6b834e-c6ff-54b9-ab72-e765e7f806cf/AQACqeu1hRj1aEK191MHiv7-InXJS2x4A2C3T_F7NKcRrwcdCGW-QBO8-k0BFBw6P7TFNuKsAPrnwqhHxxlHWxLJv4k.webp"
-    },
-    {
-      "id": 46,
-      "title": "Кавказская пленница",
-      "year": 1966,
-      "director": "Леонид Гайдай",
-      "genre": "Комедия",
-      "rating": 8.6,
-      "description": "Студент Шурик приезжает на Кавказ изучать местные обычаи и случайно спасает девушку от похищения для принудительного замужества.",
-      "poster": "https://resizer.mail.ru/p/d1f5f054-19f1-5f9f-b09a-558a19b5e104/AQACpqlnr9unG3bXws_Ca5Cj_cMrdRlERFPY5ChbhVfc0NJjv_FrvzdaPNabL7_ZZ_shwekTNArVJqBaIN6odulMhyU.webp"
-    },
-    {
-      "id": 47,
-      "title": "Джентльмены удачи",
-      "year": 1971,
-      "director": "Александр Серый",
-      "genre": "Комедия",
-      "rating": 8.5,
-      "description": "Заведующий детским садом, похожий на главаря банды, помогает милиции разыскать украденный золотой шлем Александра Македонского.",
-      "poster": "https://resizer.mail.ru/p/90295069-7685-5031-9d82-8ae6c17f3451/AQAChHhuqlXyoPbCXyCKMoFIlrpvC8f-fP8AVjyniVTp5aDDKuUENEIe1e6BoOhvY_sU7PA6kyjqocSZD_1CJcIboy0.webp"
-    },
-    {
-      "id": 48,
-      "title": "Белое солнце пустыни",
-      "year": 1970,
-      "director": "Владимир Мотыль",
-      "genre": "Боевик",
-      "rating": 8.3,
-      "description": "Красноармеец Сухов по пути домой в Среднюю Азию освобождает гарем местного бандита и защищает женщин от его мести.",
-      "poster": "https://resizer.mail.ru/p/3649a86b-9079-5306-91d8-e94070666223/AQACTJeTFn4d2RL3eqvgU4Kx8AUrc41gWPcF7EKLN-Y1u5-VWNQPSzvITxg134CgJNfeoJZpIjwwHwTbM3KJDkv2Nkw.webp"
-    },
-    {
       "id": 49,
       "title": "Москва слезам не верит",
       "year": 1979,
@@ -491,24 +481,34 @@
       "poster": "https://resizer.mail.ru/p/3a5fa042-5f0e-50e7-8b04-c9170ccd3e21/AQACRxKll_odMt_TIKJU8PMtlVApAGYMF2WmCNfuzqUkzDuXkZzuCkXqp1zlBGXen6e_pvVX_qBO8M0R9yUtYLtSOxk.webp"
     },
     {
-      "id": 50,
-      "title": "Золотой телёнок",
-      "year": 1968,
-      "director": "Михаил Швейцер",
-      "genre": "Комедия",
-      "rating": 8.2,
-      "description": "Авантюрист Остап Бендер отправляется на поиски подпольного миллионера Корейко, чтобы отобрать у него деньги.",
-      "poster": "https://resizer.mail.ru/p/709dc2ea-fb84-59c4-a0cb-49fe2c299cde/AQACHVIVQIx_QXSg0IXmIFW88xCTNmJTeOd_1bn69uV_FTHNqnLmzVNuSQMVImGucnVilGGKD-jewe1EpwPFHs0lnDE.webp"
+      "id": 40,
+      "title": "The Intouchables",
+      "year": 2011,
+      "director": "Olivier Nakache, Éric Toledano",
+      "genre": "Comedy",
+      "rating": 8.5,
+      "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+      "poster": "https://dummyimage.com/300x450/F39C12/ffffff&text=The+Intouchables"
     },
     {
-      "id": 51,
-      "title": "Служебный роман",
-      "year": 1977,
-      "director": "Эльдар Рязанов",
-      "genre": "Комедия",
+      "id": 30,
+      "title": "The Lives of Others",
+      "year": 2006,
+      "director": "Florian Henckel von Donnersmarck",
+      "genre": "Thriller",
       "rating": 8.4,
-      "description": "Робкий статистик влюбляется в свою строгую начальницу и пытается изменить её отношение к себе.",
-      "poster": "https://resizer.mail.ru/p/8b21aa15-5343-5586-b574-473a57eff618/AQACt2rhJGNLTngL8R3Sm4lhXYsmpSOKepDcVbQB5d3FoONpqyUJN3gzDSRTkmi9tKhtUN9Uh0-1LTx5AsiMxCkWDBw.webp"
+      "description": "In 1984 East Berlin, an agent of the secret police conducting surveillance on a writer and his lover finds himself becoming increasingly absorbed by their lives.",
+      "poster": "https://dummyimage.com/300x450/8E44AD/ffffff&text=The+Lives+of+Others"
+    },
+    {
+      "id": 31,
+      "title": "Apocalypse Now",
+      "year": 1979,
+      "director": "Francis Ford Coppola",
+      "genre": "War",
+      "rating": 8.4,
+      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel.",
+      "poster": "https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
     },
     {
       "id": 52,
@@ -521,34 +521,34 @@
       "poster": "https://resizer.mail.ru/p/860afd4d-d62c-5761-816c-ee2488f1c38b/AQACthYn5OOcqULL0gls8NCw5O3pHHww-L45V144TT9e6sT_u8hqyL9cI6dB7gn6OXLqxwln0lcF_mFOveRwy8XxJlw.webp"
     },
     {
-      "id": 53,
-      "title": "Покровские ворота",
-      "year": 1982,
-      "director": "Михаил Козаков",
-      "genre": "Комедия",
-      "rating": 8.5,
-      "description": "История молодого человека, приехавшего в Москву и поселившегося в коммунальной квартире с колоритными соседями.",
-      "poster": "https://resizer.mail.ru/p/ea443b22-f44f-566e-982b-8995cdf2f3ee/AQACZBS6jCQKmuYhFEWm8JeXy074QqeM3idtrn9gk3CraNiD1UmCoD9rSCIPG3HBGHEPPBrzJO0nvuf1qtgbWrsNZ6w.webp"
-    },
-    {
-      "id": 54,
-      "title": "Двенадцать стульев",
-      "year": 1971,
-      "director": "Леонид Гайдай",
-      "genre": "Комедия",
+      "id": 35,
+      "title": "Alien",
+      "year": 1979,
+      "director": "Ridley Scott",
+      "genre": "Sci-Fi",
       "rating": 8.4,
-      "description": "Остап Бендер и Киса Воробьянинов отправляются на поиски стульев из гарнитура, в одном из которых спрятаны драгоценности.",
-      "poster": "https://resizer.mail.ru/p/be43c245-f74d-51dd-8d0b-584bd1f3dc13/AQACOk_2Xj0Wax-5122-SMA6XTwF7aBCL8TENlYyWhp4leMuZjODLLheX_c8O-tj8yTyAYzDlOBnG5w6ZxNSjryw7SQ.webp"
+      "description": "After a space merchant vessel receives an unknown transmission as a distress call, one of the crew is attacked by a mysterious life form.",
+      "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
     },
     {
-      "id": 55,
-      "title": "Семнадцать мгновений весны",
-      "year": 1973,
-      "director": "Татьяна Лиознова",
-      "genre": "Детектив",
-      "rating": 8.9,
-      "description": "Советский разведчик Штирлиц работает под прикрытием в нацистской Германии в последние дни Второй мировой войны.",
-      "poster": "https://resizer.mail.ru/p/6ea82093-a3b0-5ea2-b7f9-090b0cf57d00/AQACNZh6JtKJe0AFwr4IqtAxJOpj4s4C8Yf9ziRzvXfautAzlUlF9X_pwOwuqNiEGhAefTXEnYePXuS-HcoddWHRAp4.webp"
+      "id": 42,
+      "title": "Брат 2",
+      "year": 2000,
+      "director": "Алексей Балабанов",
+      "genre": "Драма",
+      "rating": 8.2,
+      "description": "Данила Багров отправляется в Америку, чтобы отомстить за убийство друга и спасти его близких от бандитов.",
+      "poster": "https://resizer.mail.ru/p/5574f4b6-3a41-5965-9ac8-1f81aae93b81/AQACBIzUQhom0zfXgENlhLLznQYMdqjPpNrJElrttwo9QHiGicyqshgzrJC0yjNcujKn16iI1TJ56fiBSDVA0UOiY-Q.webp"
+    },
+    {
+      "id": 12,
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "director": "Peter Jackson",
+      "genre": "Fantasy",
+      "rating": 8.8,
+      "description": "A meek Hobbit and eight companions set out on a journey to destroy the One Ring and the dark lord Sauron.",
+      "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
     }
   ]
 }
