@@ -399,6 +399,156 @@
       "rating": 8.5,
       "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
       "poster": "https://dummyimage.com/300x450/F39C12/ffffff&text=The+Intouchables"
+    },
+    {
+      "id": 41,
+      "title": "Брат",
+      "year": 1997,
+      "director": "Алексей Балабанов",
+      "genre": "Драма",
+      "rating": 8.3,
+      "description": "Данила Багров возвращается из армии и приезжает в Петербург к старшему брату. Брат оказывается киллером, и Данила становится его помощником.",
+      "poster": "https://resizer.mail.ru/p/3ad13f2b-056a-5fc2-894f-d56e8f946c7a/AQACbtGlpVnKNJHdYlrCpJrKJ-2ZpHst08fjzGR0MW0FEh1eGAnEMc_tqsRLwYGw8-FBrRS4gfMzzchrLKBJXGuoXPI.webp"
+    },
+    {
+      "id": 42,
+      "title": "Брат 2",
+      "year": 2000,
+      "director": "Алексей Балабанов",
+      "genre": "Драма",
+      "rating": 8.2,
+      "description": "Данила Багров отправляется в Америку, чтобы отомстить за убийство друга и спасти его близких от бандитов.",
+      "poster": "https://resizer.mail.ru/p/5574f4b6-3a41-5965-9ac8-1f81aae93b81/AQACBIzUQhom0zfXgENlhLLznQYMdqjPpNrJElrttwo9QHiGicyqshgzrJC0yjNcujKn16iI1TJ56fiBSDVA0UOiY-Q.webp"
+    },
+    {
+      "id": 43,
+      "title": "Иван Васильевич меняет профессию",
+      "year": 1973,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.7,
+      "description": "Инженер-изобретатель создаёт машину времени, которая переносит управдома и вора-рецидивиста в XVI век, а Ивана Грозного - в современную Москву.",
+      "poster": "https://resizer.mail.ru/p/c30d46f4-4a16-55b1-bce6-e7aca50e3161/AQACIbfjFhnsddJ6Gnj-68bIlcX5EbVObpABb1VuZVK_wAC2g3jwuGJrsUAjl-HUNyjO80cJa3bPNfcCqJ0rn4c2Fgs.webp"
+    },
+    {
+      "id": 44,
+      "title": "Бриллиантовая рука",
+      "year": 1968,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.5,
+      "description": "Советский служащий случайно становится курьером контрабандистов, когда на его руку в гипсе надевают драгоценности.",
+      "poster": "https://resizer.mail.ru/p/2bbae1db-91d7-5a7c-94e0-496467b7d5ff/AQAChQ4lhxOGLOerHXxsZt9DGJsgffzGCBWER_lu9vEh4FJZQod6Gc2PoeokDX2H52sjErCaxPEt_x1sr6FN0fTdx6k.webp"
+    },
+    {
+      "id": 45,
+      "title": "Операция Ы и другие приключения Шурика",
+      "year": 1965,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.7,
+      "description": "Три истории о приключениях студента Шурика: подготовка к экзамену, работа на стройке и разоблачение воров на складе.",
+      "poster": "https://resizer.mail.ru/p/1e6b834e-c6ff-54b9-ab72-e765e7f806cf/AQACqeu1hRj1aEK191MHiv7-InXJS2x4A2C3T_F7NKcRrwcdCGW-QBO8-k0BFBw6P7TFNuKsAPrnwqhHxxlHWxLJv4k.webp"
+    },
+    {
+      "id": 46,
+      "title": "Кавказская пленница",
+      "year": 1966,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.6,
+      "description": "Студент Шурик приезжает на Кавказ изучать местные обычаи и случайно спасает девушку от похищения для принудительного замужества.",
+      "poster": "https://resizer.mail.ru/p/d1f5f054-19f1-5f9f-b09a-558a19b5e104/AQACpqlnr9unG3bXws_Ca5Cj_cMrdRlERFPY5ChbhVfc0NJjv_FrvzdaPNabL7_ZZ_shwekTNArVJqBaIN6odulMhyU.webp"
+    },
+    {
+      "id": 47,
+      "title": "Джентльмены удачи",
+      "year": 1971,
+      "director": "Александр Серый",
+      "genre": "Комедия",
+      "rating": 8.5,
+      "description": "Заведующий детским садом, похожий на главаря банды, помогает милиции разыскать украденный золотой шлем Александра Македонского.",
+      "poster": "https://resizer.mail.ru/p/90295069-7685-5031-9d82-8ae6c17f3451/AQAChHhuqlXyoPbCXyCKMoFIlrpvC8f-fP8AVjyniVTp5aDDKuUENEIe1e6BoOhvY_sU7PA6kyjqocSZD_1CJcIboy0.webp"
+    },
+    {
+      "id": 48,
+      "title": "Белое солнце пустыни",
+      "year": 1970,
+      "director": "Владимир Мотыль",
+      "genre": "Боевик",
+      "rating": 8.3,
+      "description": "Красноармеец Сухов по пути домой в Среднюю Азию освобождает гарем местного бандита и защищает женщин от его мести.",
+      "poster": "https://resizer.mail.ru/p/3649a86b-9079-5306-91d8-e94070666223/AQACTJeTFn4d2RL3eqvgU4Kx8AUrc41gWPcF7EKLN-Y1u5-VWNQPSzvITxg134CgJNfeoJZpIjwwHwTbM3KJDkv2Nkw.webp"
+    },
+    {
+      "id": 49,
+      "title": "Москва слезам не верит",
+      "year": 1979,
+      "director": "Владимир Меньшов",
+      "genre": "Драма",
+      "rating": 8.3,
+      "description": "История трёх подруг, приехавших покорять Москву в 1950-х годах, их судьбы, любви и разочарования.",
+      "poster": "https://resizer.mail.ru/p/3a5fa042-5f0e-50e7-8b04-c9170ccd3e21/AQACRxKll_odMt_TIKJU8PMtlVApAGYMF2WmCNfuzqUkzDuXkZzuCkXqp1zlBGXen6e_pvVX_qBO8M0R9yUtYLtSOxk.webp"
+    },
+    {
+      "id": 50,
+      "title": "Золотой телёнок",
+      "year": 1968,
+      "director": "Михаил Швейцер",
+      "genre": "Комедия",
+      "rating": 8.2,
+      "description": "Авантюрист Остап Бендер отправляется на поиски подпольного миллионера Корейко, чтобы отобрать у него деньги.",
+      "poster": "https://resizer.mail.ru/p/709dc2ea-fb84-59c4-a0cb-49fe2c299cde/AQACHVIVQIx_QXSg0IXmIFW88xCTNmJTeOd_1bn69uV_FTHNqnLmzVNuSQMVImGucnVilGGKD-jewe1EpwPFHs0lnDE.webp"
+    },
+    {
+      "id": 51,
+      "title": "Служебный роман",
+      "year": 1977,
+      "director": "Эльдар Рязанов",
+      "genre": "Комедия",
+      "rating": 8.4,
+      "description": "Робкий статистик влюбляется в свою строгую начальницу и пытается изменить её отношение к себе.",
+      "poster": "https://resizer.mail.ru/p/8b21aa15-5343-5586-b574-473a57eff618/AQACt2rhJGNLTngL8R3Sm4lhXYsmpSOKepDcVbQB5d3FoONpqyUJN3gzDSRTkmi9tKhtUN9Uh0-1LTx5AsiMxCkWDBw.webp"
+    },
+    {
+      "id": 52,
+      "title": "Ирония судьбы, или С лёгким паром!",
+      "year": 1975,
+      "director": "Эльдар Рязанов",
+      "genre": "Комедия",
+      "rating": 8.3,
+      "description": "В новогоднюю ночь москвич по ошибке улетает в Ленинград и попадает в точно такую же квартиру, где живёт незнакомая женщина.",
+      "poster": "https://resizer.mail.ru/p/860afd4d-d62c-5761-816c-ee2488f1c38b/AQACthYn5OOcqULL0gls8NCw5O3pHHww-L45V144TT9e6sT_u8hqyL9cI6dB7gn6OXLqxwln0lcF_mFOveRwy8XxJlw.webp"
+    },
+    {
+      "id": 53,
+      "title": "Покровские ворота",
+      "year": 1982,
+      "director": "Михаил Козаков",
+      "genre": "Комедия",
+      "rating": 8.5,
+      "description": "История молодого человека, приехавшего в Москву и поселившегося в коммунальной квартире с колоритными соседями.",
+      "poster": "https://resizer.mail.ru/p/ea443b22-f44f-566e-982b-8995cdf2f3ee/AQACZBS6jCQKmuYhFEWm8JeXy074QqeM3idtrn9gk3CraNiD1UmCoD9rSCIPG3HBGHEPPBrzJO0nvuf1qtgbWrsNZ6w.webp"
+    },
+    {
+      "id": 54,
+      "title": "Двенадцать стульев",
+      "year": 1971,
+      "director": "Леонид Гайдай",
+      "genre": "Комедия",
+      "rating": 8.4,
+      "description": "Остап Бендер и Киса Воробьянинов отправляются на поиски стульев из гарнитура, в одном из которых спрятаны драгоценности.",
+      "poster": "https://resizer.mail.ru/p/be43c245-f74d-51dd-8d0b-584bd1f3dc13/AQACOk_2Xj0Wax-5122-SMA6XTwF7aBCL8TENlYyWhp4leMuZjODLLheX_c8O-tj8yTyAYzDlOBnG5w6ZxNSjryw7SQ.webp"
+    },
+    {
+      "id": 55,
+      "title": "Семнадцать мгновений весны",
+      "year": 1973,
+      "director": "Татьяна Лиознова",
+      "genre": "Детектив",
+      "rating": 8.9,
+      "description": "Советский разведчик Штирлиц работает под прикрытием в нацистской Германии в последние дни Второй мировой войны.",
+      "poster": "https://resizer.mail.ru/p/6ea82093-a3b0-5ea2-b7f9-090b0cf57d00/AQACNZh6JtKJe0AFwr4IqtAxJOpj4s4C8Yf9ziRzvXfautAzlUlF9X_pwOwuqNiEGhAefTXEnYePXuS-HcoddWHRAp4.webp"
     }
   ]
 }
